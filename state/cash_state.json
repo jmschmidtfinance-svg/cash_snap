@@ -1,6 +1,6 @@
 {
-  "report_date": "2026-12-10",
-  "total_cash": 1382528.87,
+  "report_date": "2026-12-11",
+  "total_cash": 1402425.02,
   "balances": {
     "122": {
       "name": "Undeposited Funds",
@@ -8,7 +8,7 @@
     },
     "223": {
       "name": "First Bank",
-      "balance": 1376231.31
+      "balance": 1396127.46
     }
   }
 }
